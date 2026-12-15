@@ -33,12 +33,9 @@ export const zones = [
 
 export const nav = [
   { label: "Accueil", href: "/" },
-  { label: "À propos", href: "/a-propos" },
   { label: "Prestations", href: "/prestations", children: true },
   { label: "Professionnels", href: "/professionnels" },
   { label: "Réalisations", href: "/realisations" },
-  { label: "Avis clients", href: "/avis" },
-  { label: "Contact", href: "/contact" },
 ] as const;
 
 export const reassurance = [
