@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/Button";
 /** Hero : logo dominant, fond blanc bleuté, deux CTA. Aucun titre marketing, aucune photo. */
 export function Hero() {
   return (
-    <section aria-label="OGEP NETTOYAGE" className="relative isolate overflow-hidden bg-[radial-gradient(70%_60%_at_50%_38%,#ffffff_0%,#f3f9fc_55%,#e6f2f8_100%)]">
+    <section aria-label="OGEP NETTOYAGE" className="relative isolate overflow-hidden max-md:flex max-md:min-h-[calc(100svh-4.25rem)] max-md:items-center bg-[radial-gradient(70%_60%_at_50%_38%,#ffffff_0%,#f3f9fc_55%,#e6f2f8_100%)]">
       <h1 className="sr-only">OGEP NETTOYAGE — Nettoyage, débarras et remise en état de logements à Orléans et dans le Loiret</h1>
 
       {/* lumières douces */}
@@ -35,7 +35,7 @@ export function Hero() {
         ))}
       </svg>
 
-      <div className="container-x flex flex-col items-center pt-8 pb-24 text-center md:pt-12 md:pb-28">
+      <div className="container-x flex w-full flex-col items-center pt-8 pb-28 text-center max-md:pb-32 md:pt-12 md:pb-28">
         <div className="hero-logo relative w-[min(86vw,34rem,calc((100svh-18rem)*1.056))] min-w-[15rem]" style={{ aspectRatio: "1172 / 1110", ["--logo" as string]: "url(/brand/logo-mask.webp)" }}>
           <Image src="/brand/logo-transparent.webp" alt="OGEP NETTOYAGE — Parce que la qualité est nécessaire" fill priority sizes="(min-width:640px) 544px, 86vw" className="object-contain" />
           <span aria-hidden="true" className="hero-shine" />

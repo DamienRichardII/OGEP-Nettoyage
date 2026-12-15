@@ -3,7 +3,7 @@ import { Icon, type IconName } from "@/components/ui/Icon";
 
 export function TrustBar() {
   return (
-    <section aria-label="Nos garanties" className="relative z-10 -mt-14 md:-mt-16">
+    <section aria-label="Nos garanties" className="relative z-10 mt-8 md:-mt-16">
       <div className="container-x">
         <ul className="card grid grid-cols-2 gap-x-4 gap-y-5 p-5 shadow-lift sm:p-6 lg:grid-cols-5 lg:divide-x lg:divide-line lg:items-stretch lg:gap-y-0 lg:p-0">
           {reassurance.map((r, i) => (
