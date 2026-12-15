@@ -9,8 +9,8 @@ export function Hero() {
 
       {/* lumières douces */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-32 -left-24 size-120 rounded-full bg-turq/20 blur-3xl md:[animation:drift_16s_ease-in-out_infinite]" />
-        <div className="absolute -right-24 -bottom-32 size-136 rounded-full bg-deep/15 blur-3xl md:[animation:drift_20s_ease-in-out_infinite_reverse]" />
+        <div className="absolute -top-32 -left-24 size-120 rounded-full bg-[radial-gradient(closest-side,rgb(35_169_187/.22),transparent)] md:[animation:drift_16s_ease-in-out_infinite]" />
+        <div className="absolute -right-24 -bottom-32 size-136 rounded-full bg-[radial-gradient(closest-side,rgb(18_102_157/.16),transparent)] md:[animation:drift_20s_ease-in-out_infinite_reverse]" />
       </div>
 
       {/* formes géométriques inspirées du logo */}

@@ -78,7 +78,7 @@ export default function Home() {
 
       <section aria-label="Intervention rapide" className="relative overflow-hidden bg-navy py-16 text-white md:py-24">
         <svg aria-hidden="true" className="pointer-events-none absolute -right-20 -bottom-24 w-136 text-turq/30" viewBox="0 0 200 200" fill="none" stroke="currentColor" strokeWidth=".6"><rect x="40" y="40" width="120" height="120" transform="rotate(45 100 100)" /><rect x="58" y="58" width="84" height="84" transform="rotate(45 100 100)" /><rect x="55" y="55" width="90" height="90" /></svg>
-        <div className="pointer-events-none absolute -top-40 -left-20 size-120 rounded-full bg-turq/20 blur-3xl" aria-hidden="true" />
+        <div className="pointer-events-none absolute -top-40 -left-20 size-120 rounded-full bg-[radial-gradient(closest-side,rgb(35_169_187/.22),transparent)]" aria-hidden="true" />
         <div className="container-x relative grid items-center gap-8 lg:grid-cols-[1.3fr_1fr]">
           <div className="reveal">
             <p className="eyebrow text-turq">Réactivité</p>
