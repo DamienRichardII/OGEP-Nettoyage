@@ -19,7 +19,7 @@ const pairs: Pair[] = [
   { id: 16, title: "Cuisine — évier et plan de travail", service: "nettoyage-logements", ratio: 700 / 931 },
   { id: 8, title: "Pièce de vie — remise en état complète", service: "remise-en-etat", ratio: 733 / 978 },
   { id: 3, title: "Logement très encombré — pièce principale", service: "nettoyage-diogene", ratio: 900 / 1200 },
-  { id: 1, title: "Cuisine — évier", service: "nettoyage-logements", ratio: 1020 / 765 },
+  { id: 1, title: "Cuisine — évier", service: "nettoyage-logements", ratio: 758 / 659 },
   { id: 2, title: "Chambre — sol dégagé et nettoyé", service: "debarras", ratio: 1020 / 765 },
   { id: 12, title: "Séjour — débarras et nettoyage du sol", service: "nettoyage-diogene", ratio: 600 / 800 },
   { id: 7, title: "Cuisine équipée — nettoyage approfondi", service: "nettoyage-logements", ratio: 706 / 531 },
